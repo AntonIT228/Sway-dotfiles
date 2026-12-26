@@ -36,6 +36,11 @@
 <br>
 
 <p align="center">
+  <img width="100%" alt="20261226_22h53m33s_grim" src="https://github.com/user-attachments/assets/eb6de825-cfbe-4839-bbd5-cef3b13906c2" />
+</p>
+<br>
+
+<p align="center">
   <img width="100%" alt="20261226_21h23m43s_grim" src="https://github.com/user-attachments/assets/0b42853f-4d65-44da-b62a-20015dd66339" />
 </p>
 <br>
