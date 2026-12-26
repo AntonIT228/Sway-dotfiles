@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg9"
+   sodipodi:docname="weather-freezing-scattered-rain-symbolic.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview9"
+     pagecolor="#8d8d8d"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="15.895833"
+     inkscape:cx="11.63827"
+     inkscape:cy="21.515073"
+     inkscape:window-width="1920"
+     inkscape:window-height="1000"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg9"
+     showguides="false" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">.ColorScheme-Text { color:#dfdfdf; }
+.ColorScheme-Highlight { color:#4285f4; }
+.ColorScheme-NeutralText { color:#ff9800; }
+.ColorScheme-PositiveText { color:#4caf50; }
+.ColorScheme-NegativeText { color:#f44336; }
+</style>
+  </defs>
+  <defs
+     id="defs9" />
+  <path
+     d="M 19.255392,18.231489 H 7.4654235 c -1.5026307,0 -2.7207612,-1.218084 -2.7207612,-2.720766 0,-1.185796 0.7586296,-2.194469 1.8170329,-2.567032 -0.00214,-0.05095 -0.00322,-0.102213 -0.00322,-0.153726 0,-2.003475 1.6241674,-3.6276808 3.6276818,-3.6276808 0.06248,0 0.124702,0.00155 0.186463,0.00469 0.590589,-2.0960382 2.516705,-3.6323886 4.801598,-3.6323886 2.754858,0 4.988059,2.233228 4.988059,4.9880554 0,0.189276 -0.01051,0.376101 -0.03113,0.559931 1.580406,0.391793 2.751866,1.819646 2.751866,3.521217 0,2.003475 -1.624199,3.627677 -3.627677,3.627677 z"
+     id="path7"
+     style="stroke-width:0.906925"
+     class="ColorScheme-Text"
+     fill="currentColor" />
+  <path
+     d="m 9.5415525,18.710139 -1.4362462,1.435959 1.4362462,1.435958 1.4362455,-1.435958 z"
+     id="path1-3"
+     style="stroke-linejoin:bevel;stroke-width:0.478704;fill-opacity:1;fill:currentColor;"
+     class="ColorScheme-Text" />
+  <path
+     d="m 17.201531,18.710139 -1.436244,1.435959 1.436244,1.435958 1.436249,-1.435958 z"
+     id="path2-6"
+     style="stroke-linejoin:bevel;stroke-width:0.478704;fill-opacity:1;fill:currentColor;"
+     class="ColorScheme-Text" />
+  <path
+     d="m 14.705679,21.3658 a 0.95749794,0.9573053 0 0 0 0,1.353819 0.95749794,0.9573053 0 0 0 1.354092,0 0.95749794,0.9573053 0 0 0 0,-1.353819 l -0.677047,-0.676909 z"
+     id="path7-6"
+     style="stroke-linejoin:bevel;stroke-width:0.478704;fill-opacity:1;fill:currentColor;"
+     class="ColorScheme-Text" />
+  <path
+     d="m 12.691724,19.466408 a 0.95749794,0.9573053 0 0 0 0,1.353821 0.95749794,0.9573053 0 0 0 1.354091,0 0.95749794,0.9573053 0 0 0 0,-1.353821 l -0.677049,-0.67691 z"
+     id="path8-2"
+     style="stroke-linejoin:bevel;stroke-width:0.478704;fill-opacity:1;fill:currentColor;"
+     class="ColorScheme-Text" />
+  <path
+     d="m 11.35846,20.696141 -1.148998,1.148765 1.148998,1.148767 1.148997,-1.148767 z"
+     id="path2-6-6"
+     style="stroke-linejoin:bevel;stroke-width:0.382962;fill-opacity:1;fill:currentColor;"
+     class="ColorScheme-Text" />
+</svg>

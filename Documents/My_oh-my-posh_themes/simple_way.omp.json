@@ -1,0 +1,201 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 4,
+  "final_space": true,
+  "palette": {
+    "user": "#FFFFFF",
+    "at": "#585B70",
+    "os": "#7F849C",
+    "path": "#CDD6F4",
+    "arrow": "#F38BA8",
+    "git": "#89B4FA",
+    "git_changed": "#F9E2AF",
+    "git_diverged": "#FAB387",
+    "git_ahead": "#CBA6F7",
+    "git_behind": "#F38BA8"
+  },
+  "palettes": {
+    "template": "{{ .Env.POSH_PALETTE }}",
+    "list": {
+      "mono": {
+        "user": "#FFFFFF",
+        "at": "#585B70",
+        "os": "#7F849C",
+        "path": "#CDD6F4",
+        "arrow": "#F38BA8",
+        "git": "#9399B2",
+        "git_changed": "#F9E2AF",
+        "git_diverged": "#FAB387",
+        "git_ahead": "#BAC2DE",
+        "git_behind": "#F38BA8"
+      },
+      "winter": {
+	"user": "#ECEFF4",
+	"at": "#4C566A",
+  	"os": "#88C0D0",
+  	"path": "#81A1C1",
+  	"arrow": "#5E81AC",
+  	"git": "#D8DEE9",
+  	"git_changed": "#EBCB8B",
+  	"git_diverged": "#D08770",
+  	"git_ahead": "#A3BE8C",
+  	"git_behind": "#BF616A"
+      },
+      "gruvbox": {
+        "user": "#FABD2F",
+        "at": "#EBDBB2",
+        "os": "#83A598",
+        "path": "#8EC07C",
+        "arrow": "#FB4934",
+        "git": "#83A598",
+        "git_changed": "#FABD2F",
+        "git_diverged": "#FE8019",
+        "git_ahead": "#D3869B",
+        "git_behind": "#FB4934"
+      },
+      "solarized": {
+        "user": "#B58900",
+        "at": "#586E75",
+        "os": "#268BD2",
+        "path": "#2AA198",
+        "arrow": "#DC322F",
+        "git": "#268BD2",
+        "git_changed": "#B58900",
+        "git_diverged": "#CB4B16",
+        "git_ahead": "#6C71C4",
+        "git_behind": "#DC322F"
+      },
+      "dracula": {
+        "user": "#BD93F9",
+        "at": "#6272A4",
+        "os": "#8BE9FD",
+        "path": "#50FA7B",
+        "arrow": "#FF79C6",
+        "git": "#8BE9FD",
+        "git_changed": "#F1FA8C",
+        "git_diverged": "#FFB86C",
+        "git_ahead": "#BD93F9",
+        "git_behind": "#FF5555"
+      },
+      "everforest": {
+        "user": "#D3C6AA",
+        "at": "#859289",
+        "os": "#7FBBB3",
+        "path": "#A7C080",
+        "arrow": "#E67E80",
+        "git": "#7FBBB3",
+        "git_changed": "#DBBC7F",
+        "git_diverged": "#E69875",
+        "git_ahead": "#D699B6",
+        "git_behind": "#E67E80"
+      },
+      "nord": {
+        "user": "#ECEFF4",
+        "at": "#4C566A",
+        "os": "#81A1C1",
+        "path": "#88C0D0",
+        "arrow": "#A3BE8C",
+        "git": "#81A1C1",
+        "git_changed": "#EBCB8B",
+        "git_diverged": "#D08770",
+        "git_ahead": "#B48EAD",
+        "git_behind": "#BF616A"
+      },
+      "rosepine": {
+        "user": "#E0DEF4",
+        "at": "#6E6A86",
+        "os": "#9CCFD8",
+        "path": "#EA9A97",
+        "arrow": "#F6C177",
+        "git": "#3E8FB0",
+        "git_changed": "#F6C177",
+        "git_diverged": "#EA9A97",
+        "git_ahead": "#C4A7E7",
+        "git_behind": "#EB6F92"
+      },
+      "zenburn": {
+        "user": "#DCDCCC",
+        "at": "#7F9F7F",
+        "os": "#8CD0D3",
+        "path": "#F0DFAF",
+        "arrow": "#CC9393",
+        "git": "#8CD0D3",
+        "git_changed": "#F0DFAF",
+        "git_diverged": "#DFAF8F",
+        "git_ahead": "#DC8CC3",
+        "git_behind": "#CC9393"
+      },
+      "stealth": {
+        "user": "#A6ADC8",
+        "at": "#45475A",
+        "os": "#6C7086",
+        "path": "#BAC2DE",
+        "arrow": "#FFFFFF",
+        "git": "#7F849C",
+        "git_changed": "#BAC2DE",
+        "git_diverged": "#9399B2",
+        "git_ahead": "#A6ADC8",
+        "git_behind": "#F38BA8"
+      }
+    }
+  },
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "session",
+          "style": "plain",
+          "foreground": "p:user",
+          "template": "{{ if .SSHSession }} {{ end }}{{ .UserName }}"
+        },
+        {
+          "type": "session",
+          "style": "plain",
+          "foreground": "p:os",
+          "template": "<p:at>@</>{{ .HostName }}",
+          "options": {
+           "display_host": true
+          }
+	},
+        {
+          "type": "path",
+          "style": "plain",
+          "foreground": "p:path",
+          "template": " {{ .Path }}",
+          "options": {
+            "style": "full",
+            "mapped_locations": {
+              "/tmp": ""
+            }
+          }
+        },
+        {
+          "type": "git",
+          "style": "plain",
+          "foreground": "p:git",
+          "foreground_templates": [
+            "{{ if or (.Working.Changed) (.Staging.Changed) }}p:git_changed{{ end }}",
+            "{{ if and (gt .Ahead 0) (gt .Behind 0) }}p:git_diverged{{ end }}",
+            "{{ if gt .Ahead 0 }}p:git_ahead{{ end }}",
+            "{{ if gt .Behind 0 }}p:git_behind{{ end }}"
+          ],
+          "template": " {{ .UpstreamIcon }}{{ .HEAD }}{{ if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }}  {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }}  {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }}  {{ .StashCount }}{{ end }}",
+          "options": {
+            "mapped_branches": {
+              "feat/*": " ",
+              "bug/*": "<p:git_behind>!</> "
+            }
+          }
+        },
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "p:arrow",
+          "template": " >"
+        }
+      ]
+    }
+  ]
+}

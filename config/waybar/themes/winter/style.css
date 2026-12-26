@@ -1,0 +1,180 @@
+@define-color bar-bg #1f2026;
+@define-color fg-white #ffffff;
+@define-color fg-black #000000;
+@define-color active-bg #ffffff;
+@define-color sep-color #888888;
+@define-color urgent-bg #eb4d4b;
+@define-color disconnected-bg #f53c3c;
+@define-color muted-bg #90b1b1;
+@define-color muted-fg #2a5c45;
+
+* {
+    font-family: "CaskaydiaCove Nerd Font", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+window#waybar {
+    background-color: @bar-bg;
+    color: @fg-white;
+    transition-property: background-color;
+    transition-duration: 0.5s;
+}
+
+window#waybar.termite {
+    background-color: @fg-black;
+}
+
+button {
+    box-shadow: inset 0 -3px transparent;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+button:hover {
+    background: inherit;
+    box-shadow: inset 0 -3px @fg-white;
+}
+
+#pulseaudio:hover {
+    background-color: #a3770000;
+}
+
+#workspaces button {
+    padding: 0 10px;
+    margin: 0;
+    min-height: 0;
+    min-width: 0;
+    background-color: transparent;
+    color: @fg-white;
+    box-shadow: inset 0 -3px transparent;
+}
+
+#workspaces button:hover {
+    background: rgba(0, 0, 0, 0.2);
+    color: @fg-white;
+    box-shadow: inset 0 -3px @fg-white;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    background-color: @active-bg;
+    color: @fg-black;
+    box-shadow: inset 0 0px @active-bg;
+}
+
+#workspaces button.urgent {
+    background-color: @urgent-bg;
+    color: @fg-white;
+}
+
+#mode {
+    background-color: @fg-black;
+    box-shadow: inset 0 -3px @fg-white;
+}
+
+#clock,
+#battery,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#mode,
+#scratchpad,
+#power-profiles-daemon,
+#mpd,
+#custom-sep {
+    padding: 0 10px;
+    color: @fg-white;
+}
+
+#custom-sep {
+    padding: 0 4px;
+    color: @sep-color;
+}
+
+#window,
+#workspaces {
+    margin: 0 4px;
+}
+
+.modules-left > widget:first-child > #workspaces {
+    margin-left: 0;
+}
+
+.modules-right > widget:last-child > #workspaces {
+    margin-right: 0;
+}
+
+#clock {
+    color: @fg-white;
+}
+
+#battery {
+    color: @fg-white;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: @fg-white;
+}
+
+@keyframes blink {
+    to {
+        color: @fg-white;
+    }
+}
+
+#battery.critical:not(.charging) {
+    color: @fg-white;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+label:focus {
+    background-color: @fg-black;
+}
+
+#backlight {
+    color: @fg-white;
+}
+
+#network {
+    color: @fg-white;
+}
+
+#network.disconnected {
+    background-color: @disconnected-bg;
+    color: @fg-white;
+}
+
+#pulseaudio {
+    color: @fg-white;
+}
+
+#pulseaudio.muted {
+    background-color: @muted-bg;
+    color: @muted-fg;
+}
+
+#language {
+    color: @fg-white;
+    padding: 0px;
+    margin: 0px;
+    min-width: 16px;
+}

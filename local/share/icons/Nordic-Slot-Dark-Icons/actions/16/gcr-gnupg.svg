@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="16"
+   height="16"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="gcr-gnupg.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="47.3125"
+     inkscape:cx="7.989432"
+     inkscape:cy="10.536328"
+     inkscape:window-width="1920"
+     inkscape:window-height="994"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+   .ColorScheme-Text { color:#eeeeec; } .ColorScheme-Highlight { color:#367bf0; } .ColorScheme-NeutralText { color:#ffcc44; } .ColorScheme-PositiveText { color:#3db47e; } .ColorScheme-NegativeText { color:#dd4747; }
+  </style>
+  </defs>
+  <path
+     style="fill:currentColor;fill-rule:evenodd;stroke-width:0.75"
+     class="ColorScheme-Text"
+     d="M 8.0043921,2 C 5.8690145,2 4.2499974,3.737741 4.2499974,5.8803712 V 8.0043947 H 3.5043921 l -0.00439,-0.00879 V 10.828612 C 4.1622925,9.9359236 5.178095,9.1959302 6.8530248,9.0751951 8.1168207,8.9777782 10.1781,9.0051353 11.749998,8.0234376 V 5.8803712 C 11.749998,3.737741 10.139852,2 8.0043921,2 Z m -0.00439,1.5 c 1.2424542,0 2.2500009,1.0676421 2.2500009,2.3847661 V 8 H 5.7499974 V 5.8847661 C 5.7499974,4.5676421 6.7575756,3.5 7.9999974,3.5 Z m 4.5043859,5.0229493 c -1.038967,1.1017933 -2.6593795,2.1693257 -4.78857,2.1738287 1.4066249,0.186883 2.685505,-0.06902 3.418945,-0.427736 0.733488,-0.3583774 1.865564,-1.2182692 1.075196,-0.178707 -0.790425,1.039577 -2.181932,2.200752 -5.7583015,2.15185 1.1355151,0.299503 2.8339937,0.276028 3.7119135,0.05274 0.877767,-0.223393 1.723185,-0.829352 0.947753,-0.03517 -0.775355,0.794088 -2.3510456,1.39295 -3.7778305,1.347651 -1.0477049,-0.03322 -1.68098,-0.08093 -2.5297854,0.392598 h 7.7006799 z"
+     id="path1" />
+</svg>

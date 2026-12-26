@@ -1,0 +1,118 @@
+!! Onyx by Dana Jansens
+!! inspired by "Carbon" by p0ng, and the ever so popular Vista glass look
+
+!# Set *all* fonts here
+menu.items.font:shadow=y:shadowtint=0:shadowoffset=5
+window.active.label.text.font:shadow=y:shadowtint=25:shadowoffset=8
+window.inactive.label.text.font:shadow=y:shadowtint=25:shadowoffset=8
+osd.label.text.font:shadow=y:shadowtint=-20:shadowoffset=1
+
+!! Menu background
+menu.items.bg: #ffffff
+menu.items.bg.color: #ffffff
+menu.items.bg.colorTo: #ffffff
+
+!! Menu text
+menu.items.text.color: #000000
+menu.items.justify: left
+menu.items.disabled.text.color: #000000
+
+!! Menu headers
+menu.title.bg: #ffffff
+menu.title.bg.color: #ffffff
+menu.title.bg.colorTo: #ffffff
+menu.title.text.color: #000000
+menu.title.text.justify: center
+
+!! Selected menu item
+menu.items.active.bg: flat  gradient
+menu.items.active.bg.color: #0B5363
+menu.items.active.bg.colorTo: #0B5363
+menu.items.active.text.color: #ffffff
+
+!! Titlebar
+window.active.title.bg: raised splitvertical gradient
+window.active.title.bg.color: #414141
+window.active.title.bg.colorTo: #333333
+window.inactive.title.bg: gradient splitvertical gradient flat
+window.inactive.title.bg.color: #414141
+window.inactive.title.bg.colorTo: #333333
+
+!! Titlebar text
+window.label.text.justify: left
+window.active.label.bg: parentrelative
+window.active.label.text.color: #ffffff
+window.inactive.label.bg: parentrelative
+window.inactive.label.text.color: #cccccc
+*.label.text.font: shadow=y:shadowtint=0:shadowoffset=18
+!! Window buttons
+window.active.button.unpressed.bg: raised splitvertical gradient
+window.active.button.unpressed.bg.color: #575757
+window.active.button.unpressed.bg.colorTo: #262626
+window.active.button.unpressed.image.color: #c3bfb7
+
+window.inactive.button.unpressed.bg: raised splitvertical gradient
+window.inactive.button.unpressed.bg.color: #444444
+window.inactive.button.unpressed.bg.colorTo: #2f2f2f
+window.inactive.button.unpressed.image.color: #747474
+
+window.active.button.hover.bg: raised splitvertical gradient
+window.active.button.hover.bg.color: #737373
+window.active.button.hover.bg.colorTo: #333333
+window.active.button.hover.image.color: #ffffff
+
+
+window.*.button.disabled.bg: raised splitvertical gradient
+window.*.button.disabled.bg.color: #444444
+window.*.button.disabled.bg.colorTo: #222222
+window.*.button.disabled.image.color: #707070
+
+window.*.button.pressed.bg: sunken bevel2 gradient vertical
+window.*.button.pressed.bg.color: #404040
+window.*.button.pressed.bg.colorTo: #222222
+window.*.button.pressed.image.color: #BE0000
+
+!! Borders
+window.active.handle.bg: flat gradient vertical
+window.active.handle.bg.color: #0B5363
+window.active.handle.bg.colorTo: #0B5363
+window.active.grip.bg: flat
+window.active.grip.bg.color: #222222
+window.active.grip.bg.colorTo: #222222
+
+window.inactive.handle.bg: raised gradient vertical
+window.inactive.handle.bg.color: #222222
+window.inactive.handle.bg.colorTo: #222222
+window.inactive.grip.bg: flat
+window.inactive.grip.bg.color: #222222
+window.inactive.grip.bg.colorTo: #222222
+
+window.active.border.color: #111111
+window.inactive.border.color: #111111
+window.inactive.title.separator.color: #282828
+window.active.title.separator.color: #282828
+border.width: 1
+padding.width: 3
+padding.height:0
+window.handle.width: 3
+window.active.client.color:  #222222
+window.inactive.client.color:  #222222
+window.client.padding.width: 5
+window.client.padding.height: 0
+menu.overlap: 0
+
+!! On-screen displays  OSD
+osd.border.width: 1
+osd.bg: gradient vertical flat
+osd.bg.color: #363636
+osd.bg.colorTo: #252525
+
+
+osd.hilight.bg: Solid Flat
+osd.hilight.bg.color: #0B5363
+osd.unhilight.bg: flat solid
+osd.unhilight.bg.color: #2c2c2c
+
+
+
+

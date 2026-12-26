@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="weather-clear-wind-night-symbolic.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#a6a6a6"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="11.240052"
+     inkscape:cx="24.065725"
+     inkscape:cy="23.665371"
+     inkscape:window-width="1920"
+     inkscape:window-height="1000"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+.ColorScheme-Text { 
+    color:#f1f2f3;
+}
+.ColorScheme-Highlight { color:#4285f4; }
+.ColorScheme-NeutralText { color:#ff9800; }
+.ColorScheme-PositiveText { color:#4caf50; }
+.ColorScheme-NegativeText { color:#f44336; }
+</style>
+  </defs>
+  <g
+     id="g2"
+     transform="matrix(0.99672031,0,0,0.99894087,-0.63780389,-0.52401004)">
+    <path
+       id="wind1"
+       d="M 10.580445,15.341582 H 16.38128 A 1.5820461,1.6669874 0 1 0 14.799235,13.674594"
+       style="stroke-opacity:1;stroke-linejoin:bevel;stroke:currentColor;"
+       class="ColorScheme-Text"
+       stroke-width="1.08263"
+       fill="none" />
+    <path
+       id="wind2"
+       class="ColorScheme-Text"
+       d="M 8.9983987,17.008566 H 20.60007 a 1.5820461,1.6669874 0 1 0 -1.582044,-1.666984"
+       style="stroke-opacity:1;stroke-linejoin:bevel;stroke:currentColor;"
+       stroke-width="1.08263"
+       fill="none" />
+    <path
+       id="wind3"
+       d="m 10.053096,18.675555 h 6.328184 a 1.5820461,1.6669874 0 1 1 -1.582045,1.666987"
+       style="stroke-opacity:1;stroke-linejoin:bevel;stroke:currentColor;"
+       class="ColorScheme-Text"
+       stroke-width="1.08263"
+       fill="none" />
+    <path
+       d="M 7.2744142,17.056988 C 7.0238089,17.108856 6.7817765,17.190593 6.5523527,17.298753 5.6733698,16.747966 4.8810302,16.007303 4.2328626,15.085807 1.5963473,11.376877 2.3216123,6.1143141 5.8504133,3.3487754 6.211541,3.0650095 6.5838524,2.8168534 6.975242,2.6055271 7.6271738,2.2560778 8.4556795,3.1371764 8.2976624,3.8164708 7.7576188,6.1578518 8.1747335,8.7389266 9.6587029,10.822152 c 0.5655011,0.801437 1.2410971,1.465234 1.9884951,1.986045 -2.1569258,0.04416 -4.0291508,1.726409 -4.3493574,4.049845 -0.00916,0.0665 -0.016944,0.132786 -0.023446,0.198942 z"
+       id="path1-6"
+       style="stroke-width:1.15196"
+       class="ColorScheme-Text"
+       fill="currentColor" />
+    <path
+       d="m 14.447168,6.6917337 0.591187,2.0652889 c -0.05826,0.049309 -0.1157,0.099708 -0.172259,0.1511678 L 13.143181,7.6763105 11.149215,9.1019742 11.839146,6.6917337 9.9209974,5.1636672 12.339535,5.0927782 13.143181,2.729801 l 0.803701,2.3629772 2.418502,0.070889 z"
+       id="path2"
+       style="stroke-width:1.15196"
+       class="ColorScheme-Text"
+       fill="currentColor" />
+    <path
+       d="M 21.264111,5.2896958 22.507535,4.3051307 20.945738,4.2657427 20.422556,2.729801 19.89949,4.2657427 l -1.5618,0.039389 1.24331,0.9845652 -0.447317,1.559579 1.288873,-0.9215625 1.288873,0.9215625 z"
+       id="path3"
+       style="stroke-width:1.15196"
+       class="ColorScheme-Text"
+       fill="currentColor" />
+  </g>
+</svg>

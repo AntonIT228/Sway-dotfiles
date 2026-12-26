@@ -1,0 +1,179 @@
+@define-color bg_night      #0d1624;
+@define-color bg_elevated   #17253b;
+@define-color text_snow     #f1f5f9;
+@define-color text_muted    #64748b;
+@define-color xmas_red      #ff4757;
+@define-color xmas_green    #2ed573;
+@define-color xmas_gold     #ffd32a;
+@define-color xmas_ice      #70a1ff;
+@define-color xmas_orange   #ff9f43;
+
+* {
+    font-family: "CaskaydiaCove Nerd Font", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+}
+
+window#waybar {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+window#waybar > box {
+    background-color: @bg_night;
+    color: @text_snow;
+    border-radius: 4px;
+    border: 1px solid @bg_elevated;
+    transition-property: background-color;
+    transition-duration: 1.3s;
+}
+
+window#waybar.termite > box {
+    background-color: #080e17;
+}
+
+button {
+    box-shadow: inset 0 -3px transparent;
+    border: none;
+    border-radius: 0;
+}
+
+button:hover {
+    background: inherit;
+    box-shadow: inset 0 -3px @text_snow;
+}
+
+#workspaces {
+    margin: 0;
+}
+
+.modules-left > widget:first-child > #workspaces button:first-child {
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.modules-right > widget:last-child > #workspaces {
+    margin-right: 0;
+}
+
+#workspaces button {
+    padding: 0 9px;
+    background: transparent;
+    box-shadow: none;
+    text-shadow: none;
+    font-weight: bold;
+}
+
+#workspaces button:nth-child(1) { color: @xmas_red; }
+#workspaces button:nth-child(2) { color: @xmas_green; }
+#workspaces button:nth-child(3) { color: @xmas_ice; }
+#workspaces button:nth-child(4) { color: @xmas_orange; }
+#workspaces button:nth-child(5) { color: @xmas_red; }
+#workspaces button:nth-child(6) { color: @xmas_green; }
+#workspaces button:nth-child(7) { color: @xmas_ice; }
+#workspaces button:nth-child(8) { color: @xmas_orange; }
+#workspaces button:nth-child(9) { color: @xmas_red; }
+#workspaces button:nth-child(10) { color: @xmas_green; }
+
+#workspaces button:hover {
+    background: @bg_elevated;
+    box-shadow: inset 0 -3px @text_snow;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    color: @xmas_gold;
+    background-color: @bg_elevated;
+    box-shadow: inset 0 -3px @xmas_gold;
+}
+
+#workspaces button.urgent {
+    background-color: @xmas_red;
+    color: @bg_night;
+}
+
+#mode {
+    background-color: @xmas_red;
+    color: @text_snow;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+#clock,
+#battery,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#custom-power,
+#scratchpad,
+#power-profiles-daemon,
+#mpd,
+#language,
+#tray {
+    padding: 0 10px;
+    color: @text_snow;
+}
+
+#clock {
+    color: @xmas_gold;
+    font-weight: bold;
+}
+
+#battery {
+    color: @xmas_ice;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: @xmas_green;
+}
+
+@keyframes blink {
+    to {
+        color: @xmas_red;
+    }
+}
+
+#battery.critical:not(.charging) {
+    color: @text_snow;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#backlight {
+    color: @text_snow;
+}
+
+#network {
+    color: @xmas_green;
+}
+
+#network.disconnected {
+    color: @xmas_red;
+}
+
+#pulseaudio {
+    color: @xmas_orange;
+}
+
+#pulseaudio.muted {
+    color: @text_muted;
+}
+
+#language {
+    color: @xmas_ice;
+    min-width: 24px;
+}
+
+#custom-power {
+    color: @xmas_red;
+    padding: 0 14px 0 10px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}

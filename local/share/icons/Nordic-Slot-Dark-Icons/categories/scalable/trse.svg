@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="62"
+   height="62"
+   version="1.1"
+   id="svg29"
+   sodipodi:docname="trse.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs29">
+    <linearGradient
+       id="linearGradient29"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#2d3d53;stop-opacity:1;"
+         offset="0"
+         id="stop29" />
+      <stop
+         style="stop-color:#2d3d53;stop-opacity:1;"
+         offset="1"
+         id="stop30" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient29"
+       id="linearGradient30"
+       x1="30.782633"
+       y1="60"
+       x2="30.193521"
+       y2="5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.98214286,0,0,0.98245614,-0.42857152,-0.92982455)" />
+    <linearGradient
+       id="linear0"
+       x1="4.6668269"
+       x2="4.6668269"
+       y1="4.4217565"
+       y2="60.007356"
+       gradientTransform="scale(0.98517817,1.0150448)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         style="stop-color:#24dbdb; stop-opacity:1"
+         id="stop1" />
+      <stop
+         offset="100%"
+         style="stop-color:#174475; stop-opacity:1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="linear0-3"
+       x1="0.48404298"
+       x2="15.005336"
+       y1="0.76660547"
+       y2="15.287898"
+       gradientTransform="matrix(3.1677608,0,0,3.0300908,6.2897598,6.322414)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         style="stop-color:#ff0000; stop-opacity:1"
+         id="stop1-6" />
+      <stop
+         offset="50%"
+         style="stop-color:#ffd000; stop-opacity:1"
+         id="stop2-7" />
+      <stop
+         offset="100%"
+         style="stop-color:#ff00bb; stop-opacity:1"
+         id="stop3-5" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     id="namedview29"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="7.0710678"
+     inkscape:cx="20.576807"
+     inkscape:cy="55.083618"
+     inkscape:window-width="1920"
+     inkscape:window-height="1000"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg29" />
+  <rect
+     style="opacity:0.2;stroke-width:0.9823"
+     width="55"
+     height="55.017544"
+     x="3.5"
+     y="3.9824562"
+     ry="13.754386"
+     id="rect1" />
+  <rect
+     style="fill:url(#linearGradient30);stroke-width:0.9823"
+     width="55"
+     height="55.017544"
+     x="3.5"
+     y="3"
+     ry="13.754386"
+     id="rect2" />
+  <path
+     style="opacity:0.1;fill:#ffffff;stroke-width:0.9823"
+     d="M 17.25,3 C 9.6324999,3 3.4999999,9.1344561 3.4999999,16.754386 v 0.982456 c 0,-7.61993 6.1325,-13.7543858 13.7500001,-13.7543858 h 27.5 c 7.6175,0 13.75,6.1344558 13.75,13.7543858 V 16.754386 C 58.5,9.1344561 52.3675,3 44.75,3 Z"
+     id="path28" />
+  <g
+     transform="matrix(0.72817447,0,0,0.67114535,9.2528987,9.2244794)"
+     id="g2">
+    <path
+       fill-rule="nonzero"
+       fill="#ffffff"
+       fill-opacity="1"
+       d="m 3.085938,8.605469 v 14.898437 h 11.15625 v 32.78125 h 11.160156 v -32.78125 h 11.15625 c 1.117187,0 2.234375,0.746094 2.234375,2.238282 0,1.652343 -0.558594,3.726562 -4.464844,3.726562 h -4.464844 v 11.917969 l 8.929688,14.898437 H 56.644531 L 45.488281,38.402344 c 6.691407,-2.976563 8.925781,-7.246094 8.925781,-13.40625 0,-8.253906 -6.695312,-16.390625 -15.621093,-16.390625 z m 0,0"
+       id="path2-3" />
+  </g>
+</svg>

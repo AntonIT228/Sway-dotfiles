@@ -1,0 +1,4 @@
+ls /usr/share/icons/
+ls ~/.icons/ 2>/dev/null
+ls ~/.local/share/icons/ 2>/dev/null[Icon Theme]
+Inherits=Moga-Black

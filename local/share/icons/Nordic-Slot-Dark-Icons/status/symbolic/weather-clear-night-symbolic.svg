@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="weather-clear-night-symbolic.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#b2b2b2"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="15.895833"
+     inkscape:cx="9.5622545"
+     inkscape:cy="12.644823"
+     inkscape:window-width="1920"
+     inkscape:window-height="1000"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">.ColorScheme-Text { color:#dfdfdf; }
+.ColorScheme-Highlight { color:#4285f4; }
+.ColorScheme-NeutralText { color:#ff9800; }
+.ColorScheme-PositiveText { color:#4caf50; }
+.ColorScheme-NegativeText { color:#f44336; }
+</style>
+  </defs>
+  <path
+     d="M 17.824875,4.9404067 15.417362,6.7864853 16.283304,9.6983414 13.780635,7.9759692 11.277958,9.6983414 12.143901,6.7864853 9.7364362,4.9404067 12.771949,4.8547637 13.780635,1.9999999 14.789313,4.8547637 Z m 3.330557,6.5754873 -1.560602,1.18948 0.561438,1.884142 -1.6177,-1.113356 -1.6177,1.113356 0.561435,-1.884142 -1.560602,-1.18948 1.960273,-0.04756 0.656594,-1.8556112 0.656595,1.8556112 z m -2.169617,4.710355 c 0.789816,-0.07613 1.636727,1.046743 1.132388,1.760436 -0.304511,0.428215 -0.628049,0.827877 -1.027717,1.208514 -3.720703,3.739735 -9.7442007,3.739735 -13.4553895,0 -3.7207053,-3.711189 -3.7207053,-9.74427 0,-13.4554595 0.3806345,-0.3806347 0.7803011,-0.7232062 1.2085152,-1.0277137 0.71369,-0.5043412 1.8365629,0.3425711 1.7604358,1.1323882 -0.2569287,2.7215386 0.6565948,5.54777 2.7500365,7.631746 2.08398,2.093493 4.900675,3.007015 7.631731,2.750089 z"
+     id="path1"
+     style="stroke-width:0.951587"
+     class="ColorScheme-Text"
+     fill="currentColor" />
+</svg>

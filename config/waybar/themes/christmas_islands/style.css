@@ -1,0 +1,185 @@
+@define-color bg_glass       rgba(14, 24, 38, 0.78);
+@define-color border_snow    #e8f1f5;
+@define-color text_snow      #ffffff;
+@define-color xmas_red       #ff4757;
+@define-color xmas_green     #2ed573;
+@define-color xmas_gold      #ffd32a;
+@define-color xmas_ice       #70a1ff;
+@define-color xmas_garland   #ff9f43;
+@define-color text_muted     #a4b0be;
+
+* {
+    font-family: "CaskaydiaCove Nerd Font", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+}
+
+window#waybar {
+    background-color: rgba(0, 0, 0, 0);
+    color: @text_snow;
+    transition-property: background-color;
+    transition-duration: 0.5s;
+}
+
+window#waybar.termite {
+    background-color: #0e1826;
+}
+
+button {
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+}
+
+button:hover {
+    background: transparent;
+    box-shadow: none;
+}
+
+#clock,
+#battery,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#custom-power,
+#mode,
+#scratchpad,
+#power-profiles-daemon,
+#mpd,
+#tray,
+#idle_inhibitor,
+#language,
+#keyboard-state,
+#privacy,
+#window {
+    color: @text_snow;
+    background-color: @bg_glass;
+    border: 1px solid @border_snow;
+    border-radius: 4px;
+    padding: 0 12px;
+    margin: 4px 4px;
+}
+
+window#waybar.empty #window,
+#scratchpad.empty {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+#workspaces {
+    color: @text_snow;
+    background-color: @bg_glass;
+    border: 1px solid @border_snow;
+    border-radius: 4px;
+    padding: 0 8px;
+    margin: 4px 4px;
+}
+
+#workspaces button {
+    padding:2 10px;
+    margin: 0;
+    min-height: 0;
+    min-width: 0;
+    color: @text_muted;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+#workspaces button:hover {
+    color: @xmas_gold;
+    background: transparent;
+    box-shadow: none;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    color: @xmas_gold;
+    font-weight: bold;
+    background: transparent;
+    box-shadow: none;
+}
+
+#workspaces button.urgent {
+    color: @xmas_red;
+    background: transparent;
+}
+
+@keyframes blink {
+    to {
+        color: @xmas_red;
+        border-color: @xmas_red;
+    }
+}
+
+#clock {
+    color: @xmas_gold;
+    border-color: @xmas_gold;
+    font-weight: bold;
+}
+
+#battery {
+    color: @xmas_green;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: @xmas_gold;
+}
+
+#battery.critical:not(.charging) {
+    color: @xmas_red;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#network {
+    color: @xmas_ice;
+}
+
+#network.disconnected {
+    color: @xmas_red;
+    border-color: @xmas_red;
+}
+
+#pulseaudio {
+    color: @xmas_garland;
+}
+
+#pulseaudio:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+#pulseaudio.muted {
+    color: @text_muted;
+}
+
+#backlight {
+    color: @text_snow;
+}
+
+#language {
+    color: @xmas_green;
+    min-width: 20px;
+}
+
+#custom-media {
+    min-width: 100px;
+}
+
+#custom-power {
+    color: @xmas_red;
+    border-color: @xmas_red;
+    padding: 0 11px 0 9px;
+}
+
+#custom-power:hover {
+    background-color: rgba(255, 71, 87, 0.2);
+}

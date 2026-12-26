@@ -1,0 +1,211 @@
+@define-color bg_dark        #282828;
+@define-color bg_hover       #3c3836;
+@define-color border_gruv    #3c3836;
+@define-color text_fg        #ebdbb2;
+@define-color text_muted     #928374;
+@define-color gruv_red       #fb4934;
+@define-color gruv_green     #b8bb26;
+@define-color gruv_yellow    #fabd2f;
+@define-color gruv_blue      #83a598;
+@define-color gruv_purple    #d3869b;
+@define-color gruv_aqua      #8ec07c;
+@define-color gruv_orange    #fe8019;
+
+* {
+    font-family: "JetBrainsMono Nerd Font", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    border: none;
+    border-radius: 4px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: @text_fg;
+}
+
+window#waybar > box {
+    background-color: @bg_dark;
+    border: 1px solid @border_gruv;
+    border-radius: 4px;
+    margin: 4px 6px 0 6px;
+}
+
+
+button {
+    box-shadow: none;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: transparent;
+    box-shadow: none;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#custom-power,
+#mode,
+#scratchpad,
+#power-profiles-daemon,
+#mpd,
+#tray,
+#idle_inhibitor,
+#language,
+#keyboard-state,
+#privacy,
+#window {
+    color: @text_fg;
+    background-color: transparent;
+    padding: 0 10px;
+    margin: 2px 1px;
+    border-radius: 4px;
+}
+
+#workspaces {
+    margin: 2px 4px;
+    background-color: transparent;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    box-shadow: none;
+    margin: 0;
+    min-height: 0;
+    min-width: 0;
+    color: @text_muted;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    border-radius: 4px;
+    transition: color 0.2s ease;
+}
+
+#workspaces button:hover {
+    color: @gruv_yellow;
+    background: transparent;
+    box-shadow: none;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    color: @gruv_yellow;
+    font-weight: bold;
+    background: transparent;
+    box-shadow: none;
+}
+
+#workspaces button.urgent {
+    color: @gruv_red;
+    background: transparent;
+}
+
+#mode {
+    background-color: @gruv_orange;
+    color: @bg_dark;
+    font-weight: bold;
+}
+
+@keyframes blink {
+    to {
+        background-color: @gruv_red;
+        color: @bg_dark;
+    }
+}
+
+#window {
+    color: @text_muted;
+}
+
+#clock {
+    color: @gruv_yellow;
+    font-weight: bold;
+}
+
+#battery {
+    color: @gruv_green;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: @gruv_yellow;
+}
+
+#battery.critical:not(.charging) {
+    color: @gruv_red;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#network {
+    color: @gruv_aqua;
+}
+
+#network.disconnected {
+    color: @gruv_red;
+}
+
+#pulseaudio {
+    color: @gruv_blue;
+}
+
+#pulseaudio:hover,
+#power-profiles-daemon:hover,
+#language:hover,
+#idle_inhibitor:hover {
+    background-color: @bg_hover;
+}
+
+#pulseaudio.muted {
+    color: @text_muted;
+}
+
+#cpu {
+    color: @gruv_orange;
+}
+
+#memory {
+    color: @gruv_purple;
+}
+
+#power-profiles-daemon {
+    color: @gruv_yellow;
+}
+
+#backlight {
+    color: @text_fg;
+}
+
+#language {
+    color: @gruv_green;
+    min-width: 20px;
+}
+
+#custom-media {
+    min-width: 100px;
+}
+
+#custom-power {
+    color: @gruv_red;
+    padding: 0 11px 0 9px;
+}
+
+#custom-power:hover {
+    background-color: rgba(251, 73, 52, 0.2);
+}
+
+.modules-left > widget:first-child > #workspaces {
+    margin-left: 0;
+}

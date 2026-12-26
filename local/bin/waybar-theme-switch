@@ -1,0 +1,152 @@
+#!/usr/bin/bash
+
+THEMES_DIR="$HOME/.config/waybar/themes"
+ACTIVE_FILE="$HOME/.config/waybar/current_theme"
+SYS_DIR="/etc/xdg/waybar"
+
+HEIGHT=390
+WIDTH=650
+
+theme="window { height: ${HEIGHT}px; width: ${WIDTH}px; }"
+
+
+mkdir -p "$THEMES_DIR"
+
+create_theme() {
+    local name="$1"
+    local cfg_dir="$THEMES_DIR/$name"
+
+    if [ -z "$name" ] || [ -d "$cfg_dir" ]; then
+        exit 0
+    fi
+
+    mkdir -p "$cfg_dir"
+
+    if [[ -f "$SYS_DIR/config.jsonc" ]]; then
+        cp "$SYS_DIR/config.jsonc" "$cfg_dir/config.jsonc"
+    elif [[ -f "$SYS_DIR/config" ]]; then
+        cp "$SYS_DIR/config" "$cfg_dir/config.jsonc"
+    else
+        cat > "$cfg_dir/config.jsonc" <<'EOF'
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "modules-left": ["sway/workspaces", "sway/mode"],
+  "modules-center": ["clock"],
+  "modules-right": ["pulseaudio", "network", "battery", "tray"],
+
+  "clock": {
+    "format": "{:%H:%M  %d.%m.%Y}",
+    "tooltip-format": "<tt><small>{calendar}</small></tt>"
+  },
+  "network": {
+    "format-wifi": "  {essid}",
+    "format-ethernet": "    {ipaddr}",
+    "format-disconnected": "    offline"
+  },
+  "pulseaudio": {
+    "format": "{icon}  {volume}%",
+    "format-icons": {
+      "default": ["", "", ""]
+    },
+    "on-click": "pavucontrol"
+  },
+  "battery": {
+    "format": "{icon}  {capacity}%",
+    "format-icons": ["", "", "", "", ""]
+  },
+  "tray": {
+    "spacing": 10
+  }
+}
+EOF
+    fi
+
+    if [[ -f "$SYS_DIR/style.css" ]]; then
+        cp "$SYS_DIR/style.css" "$cfg_dir/style.css"
+    else
+        cat > "$cfg_dir/style.css" <<'EOF'
+* {
+  border: none;
+  border-radius: 0;
+  font-family: "Font Awesome", "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+  font-size: 13px;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: rgba(30, 30, 46, 0.9);
+  color: #cdd6f4;
+  border-bottom: 1px solid rgba(205, 214, 244, 0.15);
+}
+
+#workspaces button {
+  padding: 0 8px;
+  color: #a6adc8;
+  background: transparent;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+  color: #cdd6f4;
+  background-color: rgba(137, 180, 250, 0.25);
+}
+
+#clock,
+#network,
+#pulseaudio,
+#battery,
+#tray {
+  padding: 0 10px;
+}
+
+#battery.warning {
+  color: #f9e2af;
+}
+
+#battery.critical {
+  color: #f38ba8;
+}
+EOF
+    fi
+
+    apply_theme "$name"
+}
+
+apply_theme() {
+    local theme="$1"
+    local theme_dir="$THEMES_DIR/$theme"
+
+    [ -d "$theme_dir" ] || exit 1
+
+    echo "$theme" > "$ACTIVE_FILE"
+    killall -q waybar || true
+    waybar -c "$theme_dir/config.jsonc" -s "$theme_dir/style.css" &
+}
+
+if [ "${1:-}" == "restore" ]; then
+    SAVED_THEME=$(cat "$ACTIVE_FILE" 2>/dev/null || echo "")
+    if [ -n "$SAVED_THEME" ] && [ -d "$THEMES_DIR/$SAVED_THEME" ]; then
+        apply_theme "$SAVED_THEME"
+    else
+        create_theme "stock"
+    fi
+    exit 0
+fi
+
+CHOICE=$( (
+    echo "+ New theme"
+    find "$THEMES_DIR" -mindepth 1 -maxdepth 1 -type d -printf "%f\n" | sort
+) | rofi -dmenu -p "Waybar:" -theme-str "$theme")
+
+case "$CHOICE" in
+    "") exit 0 ;;
+    "+ New theme")
+        NEW_NAME=$(rofi -dmenu -p "Name:")
+        create_theme "$NEW_NAME"
+        ;;
+    *)
+        apply_theme "$CHOICE"
+        ;;
+esac

@@ -1,0 +1,94 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+
+    "modules-left": [
+        "sway/workspaces"
+    ],
+    "modules-right": [
+        "disk",
+        "pulseaudio",
+        "sway/language",
+        "memory",
+        "cpu",
+        "network#wifi",
+        "network#eth",
+        "clock"
+    ],
+
+    "sway/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{icon}",
+        "format-icons": {
+            "1": "I",
+            "2": "II",
+            "3": "III",
+            "4": "IV",
+            "5": "V",
+            "6": "VI",
+            "7": "VII",
+            "8": "VIII",
+            "9": "IX",
+            "10": "X"
+        },
+        "persistent-workspaces": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": [],
+            "6": [],
+            "7": [],
+            "8": [],
+            "9": []
+        }
+    },
+    "disk": {
+        "interval": 30,
+        "format": "<span color='#e5c07b'>/</span> {percentage_used}%",
+        "path": "/"
+    },
+
+    "pulseaudio": {
+        "format": "<span color='#e5c07b'>VOL</span> {volume}%",
+        "format-muted": "<span color='#e5c07b'>VOL</span> muted",
+        "on-click": "pavucontrol"
+    },
+
+    "sway/language": {
+        "format": "<span color='#e5c07b'>{short}</span>"
+    },
+
+    "memory": {
+        "interval": 5,
+        "format": "<span color='#e5c07b'>RAM</span> {percentage}%"
+    },
+
+    "cpu": {
+        "interval": 5,
+        "format": "<span color='#e5c07b'>CPU</span> {usage}%"
+    },
+
+    "network#wifi": {
+        "interface": "wlan0",
+        "format-wifi": "<span color='#e5c07b'>{ifname}</span> {ipaddr}",
+        "format-disconnected": "<span color='#e5c07b'>wifi</span> <span color='#636d83'>disconnected</span>",
+        "tooltip-format": "{essid} ({signalStrength}%)"
+    },
+
+    "network#eth": {
+        "interface": "en*",
+        "format-ethernet": "<span color='#e5c07b'>{ifname}</span> {ipaddr}",
+        "format-disconnected": "<span color='#e5c07b'>eth</span> <span color='#636d83'>disconnected</span>"
+    },
+
+    "clock": {
+        "format": "<span color='#e5c07b'>{:%H:%M}</span>",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    }
+}

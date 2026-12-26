@@ -1,0 +1,106 @@
+* {
+    bg: #181818;
+    col1: #d0d0d0;
+    text: #ffffff;
+    text-unselect: #565656;
+    background-color: @bg;
+    text-color: @text;
+}
+
+configuration {
+    modes: "drun";
+    font: "CaskaydiaCove Nerd Font 14";
+    show-icons: false;
+    terminal: "alacritty";
+    run-command: "{cmd}";
+    disable-history: false;
+    drun-display-format: "{name}";
+    display-drun: "Search";
+    sidebar-mode: false;
+    hide-scrollbar: true;
+}
+
+window {
+    height: 500px;
+    width: 540px;
+    border: 2px;
+    border-color: @col1;
+    border-radius: 0px;
+    background-color: @bg;
+}
+
+mainbox {
+    background-color: @bg;
+}
+
+inputbar {
+    children: [ prompt, textbox-prompt-colon, entry ];
+    background-color: @bg;
+}
+
+prompt {
+    background-color: @bg;
+    text-color: @text;
+}
+
+textbox-prompt-colon {
+    text-color: @text;
+    expand: false;
+    str: "> ";
+}
+
+entry {
+    text-color: @text;
+}
+
+listview {
+    background-color: @bg;
+    border: 0px;
+    border-color: @bg;
+    padding: 4px;
+    spacing: 1px;
+    scrollbar: false;
+}
+
+element {
+    background-color: @bg;
+    text-color: @text;
+    border: 0px;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: @bg;
+    text-color: @text-unselect;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    background-color: @bg;
+    text-color: @text;
+}
+
+scrollbar {
+    width: 0px;
+    handle-width: 0px;
+    border: 0px;
+    background-color: @bg;
+    handle-color: @bg;
+}
+
+num-filtered-rows { enabled: false; }
+num-rows { enabled: false; }
+textbox-num-rows { enabled: false; }
+
+error-message {
+    background-color: @bg;
+    text-color: @text;
+    border: 0px;
+    padding: 4px;
+}
+
+textbox {
+    background-color: @bg;
+    text-color: @text;
+}

@@ -1,0 +1,160 @@
+* {
+    font-family: "CaskaydiaCove Nerd Font", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+}
+
+window#waybar {
+    background-color: rgba(0, 0, 0, 0);
+    color: #ffffff;
+    transition-property: background-color;
+    transition-duration: 0.5s;
+}
+
+window#waybar.termite {
+    background-color: #000000;
+}
+
+button {
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+}
+
+button:hover {
+    background: transparent;
+    box-shadow: none;
+}
+
+#clock,
+#battery,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#custom-power,
+#mode,
+#scratchpad,
+#power-profiles-daemon,
+#mpd,
+#tray,
+#idle_inhibitor,
+#language,
+#keyboard-state,
+#privacy,
+#window {
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    padding: 0 12px;
+    margin: 3px 4px;
+}
+
+window#waybar.empty #window,
+#scratchpad.empty {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.modules-left > widget:first-child > #workspaces {
+    margin-left: 6px;
+}
+
+.modules-right > widget:last-child > #custom-power {
+    margin-right: 6px;
+}
+
+#workspaces {
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    padding: 0 8px;
+    margin: 3px 4px;
+}
+
+#workspaces button {
+    padding: 2 10px;
+    box-shadow: none;
+    margin: 0;
+    min-height: 0;
+    min-width: 0;
+    color: #888888;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+#workspaces button:hover {
+    color: #ffffff;
+    background: transparent;
+    box-shadow: none;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    color: #ffffff;
+    font-weight: bold;
+    background: transparent;
+    box-shadow: none;
+}
+
+#workspaces button.urgent {
+    color: #eb4d4b;
+    background: transparent;
+}
+
+@keyframes blink {
+    to {
+        color: #eb4d4b;
+        border-color: #eb4d4b;
+    }
+}
+
+#battery.charging,
+#battery.plugged {
+    color: #fdfffe;
+}
+
+#battery.critical:not(.charging) {
+    color: #ffffff;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#network.disconnected {
+    color: #f53c3c;
+    border-color: #f53c3c;
+}
+
+#pulseaudio:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+#pulseaudio.muted {
+    color: #888888;
+}
+
+#custom-media {
+    min-width: 100px;
+}
+
+#custom-power {
+    padding: 0 10px 0 6px;
+}
+
+#custom-power:hover {
+    color: #eb4d4b;
+    border-color: #eb4d4b;
+}
+
+#language {
+    min-width: 20px;
+}

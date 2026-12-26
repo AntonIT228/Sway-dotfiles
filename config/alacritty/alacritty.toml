@@ -1,0 +1,31 @@
+# Window settings
+[window]
+padding = { x = 4, y = 4 }
+
+# Font settings
+[font]
+size = 14
+[font.normal]
+family = "CaskaydiaCove Nerd Font"
+style = "Regular"
+[font.bold]
+family = "CaskaydiaCove Nerd Font"
+style = "Bold"
+
+# Cursor settings
+[cursor]
+thickness = 0.15
+[cursor.style]
+shape = "Beam"
+
+# Color settings
+[colors]
+draw_bold_text_with_bright_colors = false
+[colors.primary]
+foreground = "#d8d8d8"
+background = "#181818"
+dim_foreground = "#828482"
+
+# Other settings
+[scrolling]
+history = 2000

@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="62"
+   height="62"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="flappybird.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4">
+    <linearGradient
+       id="linearGradient4"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#8dd35f;stop-opacity:1"
+         offset="0"
+         id="stop4" />
+      <stop
+         style="stop-color:#6aaf6c;stop-opacity:1;"
+         offset="1"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4"
+       id="linearGradient5"
+       x1="30.212767"
+       y1="59.017544"
+       x2="31.5"
+       y2="4.9824572"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-0.5,-1.0000005)" />
+    <filter
+       id="c"
+       width="1.0894036"
+       height="1.0893758"
+       x="-0.044701801"
+       y="-0.044687905"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".135"
+         id="feGaussianBlur2" />
+    </filter>
+    <filter
+       id="d"
+       width="1.0893967"
+       height="1.0894036"
+       x="-0.044698334"
+       y="-0.044701811"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".135"
+         id="feGaussianBlur3" />
+    </filter>
+    <radialGradient
+       id="paint0_radial_2_2323"
+       cx="0"
+       cy="0"
+       r="1"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0,71.600667,-71.600667,0,-0.7878408,81.808511)">
+      <stop
+         stop-color="#99E6C2"
+         id="stop23" />
+      <stop
+         offset="1"
+         stop-color="#36B33C"
+         id="stop24" />
+    </radialGradient>
+    <linearGradient
+       id="paint1_linear_2_2323"
+       x1="17.0257"
+       y1="18"
+       x2="17.0257"
+       y2="91.772598"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#A9E6AB"
+         id="stop25" />
+      <stop
+         offset="1"
+         stop-color="#4BB84D"
+         id="stop26" />
+    </linearGradient>
+    <filter
+       id="filter0_d_2_2323"
+       x="13.2285"
+       y="31.028799"
+       width="93.732399"
+       height="70.575104"
+       filterUnits="userSpaceOnUse"
+       color-interpolation-filters="sRGB">
+      <feFlood
+         flood-opacity="0"
+         result="BackgroundImageFix"
+         id="feFlood21" />
+      <feColorMatrix
+         in="SourceAlpha"
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+         result="hardAlpha"
+         id="feColorMatrix21" />
+      <feOffset
+         dy="6"
+         id="feOffset21" />
+      <feGaussianBlur
+         stdDeviation="4"
+         id="feGaussianBlur21" />
+      <feColorMatrix
+         type="matrix"
+         values="0 0 0 0 0.00679026 0 0 0 0 0.30676 0 0 0 0 0.0429935 0 0 0 0.638304 0"
+         id="feColorMatrix22" />
+      <feBlend
+         mode="normal"
+         in2="BackgroundImageFix"
+         result="effect1_dropShadow_2_2323"
+         id="feBlend22" />
+      <feBlend
+         mode="normal"
+         in="SourceGraphic"
+         in2="effect1_dropShadow_2_2323"
+         result="shape"
+         id="feBlend23" />
+    </filter>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask5">
+      <g
+         id="g6"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path6"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask6">
+      <g
+         id="g7"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path7"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask7">
+      <g
+         id="g8"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path8"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask8">
+      <g
+         id="g21"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path21"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask21">
+      <g
+         id="g22"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path22"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask22">
+      <g
+         id="g23"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path23"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask23">
+      <g
+         id="g24"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path24"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask24">
+      <g
+         id="g25"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path25"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask25">
+      <g
+         id="g26"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path26"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask26">
+      <g
+         id="g27"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path27"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask27">
+      <g
+         id="g28"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path28"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask28">
+      <g
+         id="g29"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <path
+           fill-rule="evenodd"
+           clip-rule="evenodd"
+           d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+           fill="#ffffff"
+           id="path29"
+           style="stroke-width:0.466667" />
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask30">
+      <g
+         id="g32"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <g
+           id="g31">
+          <path
+             fill-rule="evenodd"
+             clip-rule="evenodd"
+             d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+             fill="#ffffff"
+             id="path30"
+             style="stroke-width:0.466667" />
+        </g>
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask32">
+      <g
+         id="g34"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <g
+           id="g33">
+          <path
+             fill-rule="evenodd"
+             clip-rule="evenodd"
+             d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+             fill="#ffffff"
+             id="path32"
+             style="stroke-width:0.466667" />
+        </g>
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask34">
+      <g
+         id="g36"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <g
+           id="g35">
+          <path
+             fill-rule="evenodd"
+             clip-rule="evenodd"
+             d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+             fill="#ffffff"
+             id="path34"
+             style="stroke-width:0.466667" />
+        </g>
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask36">
+      <g
+         id="g38"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <g
+           id="g37">
+          <path
+             fill-rule="evenodd"
+             clip-rule="evenodd"
+             d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+             fill="#ffffff"
+             id="path36"
+             style="stroke-width:0.466667" />
+        </g>
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask38">
+      <g
+         id="g40"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <g
+           id="g39">
+          <path
+             fill-rule="evenodd"
+             clip-rule="evenodd"
+             d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+             fill="#ffffff"
+             id="path38"
+             style="stroke-width:0.466667" />
+        </g>
+      </g>
+    </mask>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask40">
+      <g
+         id="g42"
+         transform="matrix(2.1428571,0,0,2.1428571,61.68823,-175.30395)">
+        <g
+           id="g41">
+          <path
+             fill-rule="evenodd"
+             clip-rule="evenodd"
+             d="m 13.868386,81.808511 c 8.093773,0 13.343773,5.25 13.343773,13.343773 v 29.312456 c 0,8.09377 -5.25,13.34377 -13.343773,13.34377 h -29.312454 c -8.093773,0 -13.343773,-5.25 -13.343773,-13.34377 V 95.152284 c 0,-8.093773 5.25,-13.343773 13.343773,-13.343773 z"
+             fill="#ffffff"
+             id="path40"
+             style="stroke-width:0.466667" />
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="5.875"
+     inkscape:cx="31.489362"
+     inkscape:cy="58.468085"
+     inkscape:window-width="1920"
+     inkscape:window-height="1000"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4" />
+  <g
+     id="g43">
+    <rect
+       x="3.5"
+       y="3.9824567"
+       width="55"
+       height="55.017544"
+       ry="14.736842"
+       style="opacity:0.2;stroke-width:0.982303"
+       id="rect1" />
+    <rect
+       x="3.5"
+       y="2.9999995"
+       width="55"
+       height="55.017544"
+       ry="14.736842"
+       style="fill:url(#linearGradient5);stroke-width:0.982303"
+       id="rect2" />
+    <path
+       d="M 18.232143,2.9999995 C 10.070534,2.9999995 3.5,9.5726295 3.5,17.736843 v 0.982455 C 3.5,10.555089 10.070534,3.9824555 18.232143,3.9824555 H 43.767858 C 51.929464,3.9824555 58.5,10.555089 58.5,18.719298 V 17.736843 C 58.5,9.5726295 51.929464,2.9999995 43.767858,2.9999995 Z"
+       style="opacity:0.2;fill:#ffffff;stroke-width:0.982303"
+       id="path4" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       d="m 34.9497,74.0376 v 4.406 h 9.0504 v 4.557 h 22.6136 v -4.4243 h -4.4451 l -0.067,-4.929 h -4.5349 v -4.186 H 44.152 v 4.5763 z"
+       fill="#fbbb11"
+       id="path15"
+       transform="matrix(0.56536608,0,0,0.56695184,-2.9789454,-3.5918347)"
+       style="filter:url(#filter0_d_2_2323)"
+       mask="url(#mask40)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       d="m 62.0001,69.347 h 4.0035 l 0.1577,-4.6995 h 27.6353 l -0.1737,4.8481 0.0757,9.1484 H 66.4692 v -4.9731 h -4.4691 z"
+       fill="#fd684a"
+       id="path16"
+       transform="matrix(0.56536608,0,0,0.56695184,-2.9789454,-3.5918347)"
+       style="filter:url(#filter0_d_2_2323)"
+       mask="url(#mask38)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       d="m 25.693,51.2017 13.9537,-0.0643 -0.0754,-8.8915 h 8.6432 v -4.618 h 27.824 v 4.618 h 4.2406 l 0.1801,4.4497 h 4.551 V 64.647 H 25.693 Z"
+       fill="#ffffff"
+       id="path17"
+       transform="matrix(0.56536608,0,0,0.56695184,-2.9789454,-3.5918347)"
+       style="filter:url(#filter0_d_2_2323)"
+       mask="url(#mask36)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       d="m 61.8448,46.7845 h 4.7536 v 9.2235 h 4.7278 v 4.7159 h -9.4814 z"
+       fill="#f5f1f0"
+       id="path18"
+       transform="matrix(0.56536608,0,0,0.56695184,-2.9789454,-3.5918347)"
+       style="filter:url(#filter0_d_2_2323)"
+       mask="url(#mask34)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       d="m 44.1614,46.648 h 4.0964 v -4.3875 h 9.339 l 0.1466,13.6937 h 4.5385 l 0.1487,4.6064 h 4.0687 v 4.0865 h -3.4049 v 4.8541 L 29.9075,69.4295 v -4.7824 h -4.1613 v -4.4706 h 4.2333 v 4.4706 h 14.1819 v -4.4706 h 4.5801 v -4.355 h -4.5801 z"
+       fill="#f9f025"
+       id="path19"
+       transform="matrix(0.56536608,0,0,0.56695184,-2.9789454,-3.5918347)"
+       style="filter:url(#filter0_d_2_2323)"
+       mask="url(#mask32)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       d="m 66.5254,73.6471 h 22.5223 v 4.9859 h 4.7034 v -4.9994 -4.1467 h 5.2098 v -4.8392 h -5.4383 l 0.0023,4.8392 H 66.5254 v -4.8398 h 26.9995 v -4.0457 h -4.2234 v -13.794 h -4.3013 v -4.5917 h -4.7246 v 4.5917 h -4.6987 v 9.0206 h 4.7246 v -9.0123 h 4.6987 V 60.6201 L 66.5375,60.6014 V 56.0201 H 62.3171 V 42.2499 h -4.7 v 13.7789 h 4.6858 v 4.5913 h 4.151 v 4.0135 h -4.4062 v 4.8533 h 4.4777 l -5e-4,4.1467 h -4.4772 v 4.9994 h 4.4772 v 4.3684 H 89.0477 V 78.633 H 66.5249 Z M 48.2144,33.0288 h 27.7858 v 4.5997 l 4.2985,-0.0044 v 4.6 l -4.3055,0.0044 v -4.5997 h -9.4415 v 4.6147 H 62.3171 V 37.6288 H 48.2284 v 4.5953 h -8.7 v -4.6 h 8.686 z M 34.9536,78.4253 v -4.3831 h 9.2194 v -4.6 H 29.9536 v 4.4995 4.4994 h 4.9844 v 4.5842 h 9.0504 v -4.6 z M 34.5523,46.6471 h -8.8637 v 4.6 h 18.4713 v 4.5835 h 4.2346 v -4.6 h -4.2059 v -4.5835 h -4.6363 v -4.4207 h -5 z m 18.3276,18 v -8.8264 h -4.4777 l 0.0085,8.8264 h -4.2346 v 4.8068 h 4.2346 V 64.6471 Z M 25.7062,51.2478 V 64.6471 H 21.2285 V 51.2478 Z m 0.0128,13.3993 h 3.8429 0.3917 v 4.794 H 25.719 v -4.5999 z m 31.8355,4.8246 h 4.4777 v 4.2 h -4.4777 z m 8.9672,13.5322 v 4.6 H 43.9989 v -4.6 z"
+       fill="#424242"
+       id="path20"
+       transform="matrix(0.56536608,0,0,0.56695184,-2.9789454,-3.5918347)"
+       style="filter:url(#filter0_d_2_2323)"
+       mask="url(#mask30)" />
+  </g>
+</svg>
