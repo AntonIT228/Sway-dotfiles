@@ -130,3 +130,28 @@ chmod +x install.sh
 | <kbd>Print</kbd> | Take screenshot (`grim`) |
 
 > **Mouse:** Hold <kbd>Super</kbd> + **Left Click** to drag windows, and <kbd>Super</kbd> + **Right Click** to resize them.
+
+---
+
+### 🎨 Terminal Theme Switcher (Oh-My-Posh)
+
+You can quickly switch the Oh-My-Posh color palette straight from the terminal using aliases:
+
+---
+
+### 🎨 Terminal Theme Switcher (Oh-My-Posh)
+
+You can quickly switch the Oh-My-Posh color palette straight from the terminal using aliases (saved to `~/.cache/posh_palette`):
+
+| Command | Theme / Palette |
+| :--- | :--- |
+| `p-gruv` | Gruvbox |
+| `p-mono` | Mono *(default)* |
+| `p-drac` | Dracula |
+| `p-ever` | Everforest |
+| `p-sol` | Solarized |
+| `p-nord` | Nord |
+| `p-rose` | Rosé Pine |
+| `p-zen` | Zenburn |
+| `p-stealth` | Stealth |
+| `p-wint` | Winter |
