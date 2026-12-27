@@ -13,7 +13,7 @@ configuration {
     show-icons: false;
     terminal: "alacritty";
     run-command: "{cmd}";
-    disable-history: false;
+    disable-history: true;
     drun-display-format: "{name}";
     display-drun: "Search";
     sidebar-mode: false;
@@ -46,7 +46,7 @@ prompt {
 textbox-prompt-colon {
     text-color: @text;
     expand: false;
-    str: "> ";
+    str: " > ";
 }
 
 entry {
