@@ -135,12 +135,6 @@ chmod +x install.sh
 
 ### 🎨 Terminal Theme Switcher (Oh-My-Posh)
 
-You can quickly switch the Oh-My-Posh color palette straight from the terminal using aliases:
-
----
-
-### 🎨 Terminal Theme Switcher (Oh-My-Posh)
-
 You can quickly switch the Oh-My-Posh color palette straight from the terminal using aliases (saved to `~/.cache/posh_palette`):
 
 | Command | Theme / Palette |
